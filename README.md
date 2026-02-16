@@ -5,11 +5,11 @@ Du findest hier eine Liste von möglichen Alternativen zu den bisher üblicherwe
 
 Bitte gerne mit eigenen Ideen ergänzen! In Klammern gerne Begründungen hinter die Alternative schreiben. Fragezeichen stehen für noch nicht selbst ausprobierte Ideen.
 
-Inspirationen: [https://european-alternatives.eu](https://european-alternatives.eu), [https://openalternative.co/alternatives](https://openalternative.co/alternatives), ...
+Inspirationen: [https://european-alternatives.eu](https://european-alternatives.eu), [https://openalternative.co/alternatives](https://openalternative.co/alternatives), [https://www.kuketz-blog.de/empfehlungsecke/](https://www.kuketz-blog.de/empfehlungsecke/), ...
 
 # Surfen
 ### Browser
-- Firefox
+- Firefox/IronFox
 ### Kennwörter
 - Proton Pass, Firefox Sync
 ### Link-Sammlung
@@ -22,10 +22,7 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
  - Mullvad VPN (5€/Monat, auf bis zu 5 Geräten nutzbar)
 ### KI-Assistent
 - duck ai (mehrere Modelle ohne Tracking nutzbar)
-- Mistral AI - Le Chat
-- Ecosia AI Chat
-- OpenEuroLLM? (noch nicht verfügbar)
-- OpenGPT-X?  (noch nicht verfügbar)
+- Lumo
 ### Übersetzer
 - DeepL
 ### Zahlungen
@@ -40,13 +37,12 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
 ### OS Arm Smartphone Android
 - GrapheneOS (Google Pixel Reihe)
 - /e/OS (z.B. auf Fairphone: <https://support.fairphone.com/hc/en-us/articles/9979154556817-Google-free-Android>)
-### OS Arm Chromebook
-- Ubuntu? (<https://cdimage.ubuntu.com/noble/daily-live/current/>)
 ### Anwendungen Android
 - F-Droid (nur Open-Source)
 - Aurora Store (anonym, ohne Google-Account)
 ### OS Armbanduhren
-- nur hardening der Einstellungen möglich?
+- Eher nur hardening der Einstellungen möglich: Benachrichtiguns-Zugriff verbieten oder Einschränken
+- GadgetBridge (mit ausgewählten Geräten)
 ### OS Assistenten
 - OpenVoiceOS?
 
@@ -56,12 +52,13 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
 - Hetzner Shared Storage NX11
 ### Online Foto Backup
 - NextCloud App
+- ente.io
 ### Linux PC Backup
 - Restic?
 - Deja Dup?
 - Timeshift?
 ### Android Smartphone Backup
-- ?
+- SeedVault (in vielen Custom ROMs enthalten)
 
 
 # Organisation
@@ -81,21 +78,21 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
 ### E-Mail
 - Proton Mail
 ### Messenger
-- Threema
+- matrix.org via Element-X Client (nutzt UnifiedPush)
 - Signal (eher unsicher, siehe z.B. https://www.counterpunch.org/2025/03/07/the-revolution-will-not-be-signaled/
-- matrix.org via Element Client
+  - Molly FOSS (sicherere Variante von Signal, nutzt UnifiedPush)
+### Push-Dienst
+- UnifiedPush (z.B. auf NextCloud Server via NextPush)
 
 
 # Unterwegs
 ### Navigation Android
-- OsmAnd+ (via F-Droid, App ist aber umständlich zu konfigurieren und zu nutzen)
 - Organic Maps
-- TomTom AmiGO
 - HERE WeGo
-- ADAC Drive
+- OsmAnd+ (via F-Droid, App ist aber umständlich zu konfigurieren und zu nutzen)
 ### Navigation Android Auto
-- TomTom AmiGO
 - HERE WeGo
+- TomTom AmiGO
 - ADAC Drive
 - Organic Maps (nur bei Installation via Play Store)
 - OsmAnd+ (nur bei Kauf via Play Store)
@@ -103,17 +100,19 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
 - OpenStreetMap.org
 - ADAC Drive (Urlaub, Wohnwagen)
 ### Karten mit Höhenangaben
+- HERE WeGo (Layer Gelände)
 - OpenStreetMap (Layer CyclOSM / Topo..)
 - OsmAnd+
 ### Lieblingsorte
-- OsmAnd+ (GPX Import/Export, Sync nur über Cloud-Tarif)
 - NextCloud Maps?
+- OsmAnd+ (GPX Import/Export, Sync nur über Cloud-Tarif)
 ### Orte einmalig teilen (anwendungsübergreifend)
 - OsmAnd+ (nutzt auch pure Geo URIs)
+- Geo Share
 ### Orte/Listen dauerhaft teilen und gemeinsam bearbeiten (z.B. Urlaubsplanung)
 - ???
 ### Live-Standort teilen (dauerhaft, nicht öffentlich, z.B. für Familie)
-- Home Assistant - Standorte (via Home Assistant App)
+- Home Assistant - Standorte (via Home Assistant App oder OwnTracks)
 
 
 # Zu Hause
@@ -131,7 +130,7 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
 ### Musik-Streaming
 - Deezer, Spotify
 ### Videos
-- Youtube? (nicht angemeldet, deaktivierter Suchverlauf, etc)
+- NewPipe (Youtube Client)
 ### TV-Streaming (auf Google TV Stick)
 - ?
 ### TV-Streaming Plattformen
@@ -145,7 +144,8 @@ Inspirationen: [https://european-alternatives.eu](https://european-alternatives.
 - nextdns.io?
 - jusprog?
 - timelimit.io?
+- Google Family Link (z.B. im vertraulichen Profil in GrapheneOS beim Elternteil und manuell installiert auf Custom ROM eines Kindes)
 ### verlorene Geräte orten und zurücksetzen
-- OSS FMD
+- FMD
 ### Bluetooth Tracker
 - BLE Radar?
