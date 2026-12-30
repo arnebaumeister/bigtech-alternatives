@@ -5,7 +5,7 @@ Du findest hier eine Liste von möglichen Alternativen zu den bisher üblicherwe
 
 Bitte gerne mit eigenen Ideen ergänzen! In Klammern gerne Begründungen hinter die Alternative schreiben. Fragezeichen stehen für noch nicht selbst ausprobierte Ideen.
 
-Inspirationen: [https://european-alternatives.eu](https://european-alternatives.eu), [https://openalternative.co/alternatives](https://openalternative.co/alternatives), [https://www.kuketz-blog.de/empfehlungsecke/](https://www.kuketz-blog.de/empfehlungsecke/), ...
+Inspirationen: [https://european-alternatives.eu](https://european-alternatives.eu), [https://openalternative.co/alternatives](https://openalternative.co/alternatives), [https://www.kuketz-blog.de/empfehlungsecke/](https://www.kuketz-blog.de/empfehlungsecke/), [Altworthy](https://altworthy.com/) (Eigentümer, Preise und Lizenzen vergleichen), ...
 
 # Surfen
 ### Browser
